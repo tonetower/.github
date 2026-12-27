@@ -1,4 +1,4 @@
-[![Can you hear the difference? Two doors in the tower, 買 and 賣](https://tonetower.github.io/assets/brand/share-card.png)](https://tonetower.github.io/)
+[![Can you hear the difference? Two doors in the tower, 买 and 卖](https://tonetower.github.io/assets/brand/share-mandarin.png)](https://tonetower.github.io/)
 
 Free browser game to practice Cantonese, Mandarin and Vietnamese tones and spelling.
 
